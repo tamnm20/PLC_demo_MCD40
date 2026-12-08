@@ -1,0 +1,15 @@
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Bỏ qua môi trường ảo (mỗi máy/OS tự tạo riêng)
+.venv/
+venv/
+
+# Bỏ qua file dữ liệu, hàng chờ và log phát sinh khi chạy
+data/
+ftp_root/
+*.log
+pending.json
+pending_mqtt.json
